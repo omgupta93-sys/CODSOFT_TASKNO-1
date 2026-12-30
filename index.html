@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om - Personal Portfolio Website</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left">Om's Portfolio</div>
+        <div class="right">
+          <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Skills.html">Skills</a></li>
+            <li><a href="Projects.html">Projects</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="first">
+        <div class="leftsection">Hello, I am <span class="purple">Om Gupta</span> an aspiring <span id="element"></span></div>
+        <div class="rightsection"><img src="files/Me.jpeg" alt="Profile Picture" ">Turning Ideas into Websites and Data into Decisions.</div>
+        <hr>
+      </section>
+      <section class="second">
+        <div class="slogan">
+        <h2>Summary </h2>
+        <br>
+        <p>
+          <img src="files/dev.png" alt="Developer photo">
+          <span>I build websites, explore data, and turn ideas into meaningful digital solutions.</span>
+          <span>I'm passionate about technology, programming, and problem-solving. </span>
+          <span>I enjoy creating interactive web experiences, working with data, discovering insights, and developing solutions that make information more useful and accessible.</span>
+          <span>Currently learning, building projects, and continuously expanding my skills in Web Development and Data Analytics.</span>
+          <br>
+          <br>
+          <span id="color"> <a href="Projects.html">Explore My Work</a> | <a href="Contacts.html">Get In Touch</a></span>
+        </p>
+        <!-- <ul>
+          <li>Making Response Websites</li>
+          <li>Improving User Experience</li>
+          <li>Making the Website Interactive</li>
+        </ul> -->
+      </div>
+      <hr>
+      </section>
+      <section class="skills" id="skills">
+
+    <h2>My Skills</h2>
+    <p class="skills-intro">
+        Technologies and areas I'm exploring.
+    </p>
+
+    <div class="skills-container">
+
+        <!-- Web Development -->
+        <div class="skill-box">
+            <div class="skill-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Building responsive and interactive websites.</p>
+            <span>HTML · CSS · JavaScript</span>
+        </div>
+
+        <!-- Data Analytics -->
+        <div class="skill-box">
+            <div class="skill-icon">📊</div>
+            <h3>Data Analytics</h3>
+            <p>Analyzing data and discovering useful insights.</p>
+            <span>Excel · SQL · Power BI</span>
+        </div>
+
+        <!-- Programming -->
+        <div class="skill-box">
+            <div class="skill-icon">🐍</div>
+            <h3>Programming</h3>
+            <p>Writing code and developing applications.</p>
+            <span>Python</span>
+        </div>
+
+        <!-- Problem Solving -->
+        <div class="skill-box">
+            <div class="skill-icon">💡</div>
+            <h3>Problem Solving</h3>
+            <p>Using logic to solve practical problems.</p>
+            <span>Logic · Critical Thinking</span>
+        </div>
+
+        <!-- Programming Languange -->
+         <div class="skill-box">
+            <div class="skill-icon">🧩</div>
+            <h3>Currently Learning</h3>
+            <p>Learning Everyday and Improving.</p>
+            <span>Python · C++ · SQL · Github</span>
+        </div>
+
+        <!-- Softskills -->
+         <div class="skill-box">
+            <div class="skill-icon">🤝</div>
+            <h3>Soft Skill</h3>
+            <p>Earning certificates in Technical skills and developing Softskills.</p>
+            <span>Communication · Adaptability · Continuous Learning · Dedication</span>
+        </div>
+    </div>
+</section>
+
+
+<section class="quote-section">
+
+    <div class="quote-box">
+
+        <span class="quote-icon"></span>
+
+        <h2>
+            "Learn continuously. Build creatively.
+            Improve consistently."
+        </h2>
+
+        <p> ~Om Gupta</p>
+
+    </div>
+<hr>
+</section>
+    </main>
+    <footer class="footer">
+    <h2>Om Gupta.</h2>
+    <p>Building the Web. Discovering Insights.</p>
+
+    <hr>
+    
+    <small>Contact Me : 📩 om426474@gmail.com / ombhavans@gmail.com</small><br />
+    <small>© 2027 Om Gupta. All Rights Reserved.</small>
+</footer>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+    <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer.', 'Data Analyst.'],
+      typeSpeed: 30,
+    });
+  </script>
+      <script src="script.js"></script>
+  </body>
+</html>
