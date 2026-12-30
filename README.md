@@ -4,12 +4,14 @@
 <h4>CodSoft Web Development Internship Project</h4>
 <hr>
 <pre>About the Project
-A personal portfolio website developed as part of my CodSoft Web Development Internship. It showcases my background, technical skills, certifications, projects, and contact information.</pre>
+A personal portfolio website developed as part of my CodSoft Web Development Internship. 
+It showcases my background, technical skills, certifications, projects, and contact information.</pre>
 <br>
 <pre>
 Technologies Used
 HTML5
 CSS3
+Javascript
 Visual Studio Code
 Features
 Home and About sections
