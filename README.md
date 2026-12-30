@@ -24,7 +24,9 @@ Responsive Design
 <br>
 
 Developer
+<br>
 Om Gupta
+<br>
 Aspiring Web Developer | Python Programmer | Data Analytics Enthusiast
 
 <hr>
